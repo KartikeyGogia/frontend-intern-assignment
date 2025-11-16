@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Product Catalog</h1>
+    <div class="filters">
+      <input type="text" id="searchBox" placeholder="Search products...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+      </select>
+      <select id="sortBy">
+        <option value="">Sort By</option>
+        <option value="1">Price: Low → High</option>
+        <option value="2">Price: High → Low</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div id="products" class="grid"></div>
+  </main>
+
+  <div id="modal" class="modal hide">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+
+<img id="modalImg" alt="Product Image">
+
+<h2 id="modalTitle"></h2>
+
+<p class="category" id="modalCategory"></p>
+
+<p id="modalDesc"></p>
+S
+<p class="price" id="modalPrice"></p>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
